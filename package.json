@@ -1,0 +1,72 @@
+{
+  "name": "neopay-sdk",
+  "version": "2.0.0",
+  "description": "Stateless & Self-Hosted Multi-Crypto Payment SDK for Node.js / TypeScript",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "examples",
+    "README_TR.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build && npm run test:dist",
+    "test:dist": "node scripts/smoke-dist.mjs",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.test.json",
+    "demo": "tsx examples/demo.ts"
+  },
+  "keywords": [
+    "crypto",
+    "payment",
+    "sdk",
+    "bitcoin",
+    "litecoin",
+    "tron",
+    "usdt",
+    "monero",
+    "xpub",
+    "stateless",
+    "dogecoin",
+    "trc20"
+  ],
+  "author": "Ulaş Müezzinoğlu",
+  "license": "MIT",
+  "dependencies": {
+    "@noble/hashes": "^1.8.2",
+    "bip32": "^5.0.1",
+    "bitcoinjs-lib": "^7.0.5",
+    "bs58check": "^4.0.0",
+    "monero-ts": "^0.11.23",
+    "tiny-secp256k1": "^2.2.5"
+  },
+  "devDependencies": {
+    "@types/bs58check": "^2.1.2",
+    "@types/node": "^26.2.0",
+    "tsup": "^8.3.6",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
