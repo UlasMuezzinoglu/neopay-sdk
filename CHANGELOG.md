@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.1 (2026-12-10)
+
+No code changes.
+
+### Added
+
+- `repository`, `homepage` and `bugs` in `package.json`: npm links the package to its public GitHub repository and issue tracker.
+
 ## 2.0.0 (2026-12-10)
 
 Breaking changes that fix wrong payment states and prices.

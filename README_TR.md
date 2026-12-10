@@ -1,4 +1,4 @@
-# neopay-sdk (v2.0.0)
+# neopay-sdk (v2.0.1)
 
 > **Node.js ve TypeScript İçin Durumsuz (Stateless) ve Bağımsız Çoklu Kripto Ödeme SDK'sı**
 

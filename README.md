@@ -1,4 +1,4 @@
-# neopay-sdk (v2.0.0)
+# neopay-sdk (v2.0.1)
 
 > **Stateless & Self-Hosted Multi-Crypto Payment SDK for Node.js / TypeScript**
 
