@@ -2,6 +2,7 @@
 
 > **Stateless & Self-Hosted Multi-Crypto Payment SDK for Node.js / TypeScript**
 
+[![CI](https://github.com/UlasMuezzinoglu/neopay-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/UlasMuezzinoglu/neopay-sdk/actions/workflows/ci.yml)
 [![Türkçe README](https://img.shields.io/badge/Language-Türkçe-blue.svg)](https://unpkg.com/neopay-sdk@2/README_TR.md)
 
 `neopay-sdk` is an open-source, database-independent, and cron-free TypeScript SDK designed for self-hosted cryptocurrency payment processing. It derives payment addresses directly from HD Wallet extended keys (`XPUB`, `ZPUB`, `Ltub`, `TPUB`, `VPUB`, `DGUB`, and Monero subaddresses from a view key), converts fiat amounts into live crypto values using real-time exchange rates, and performs pure on-chain balance verification—without relying on third-party payment processors.

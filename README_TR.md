@@ -2,6 +2,7 @@
 
 > **Node.js ve TypeScript İçin Durumsuz (Stateless) ve Bağımsız Çoklu Kripto Ödeme SDK'sı**
 
+[![CI](https://github.com/UlasMuezzinoglu/neopay-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/UlasMuezzinoglu/neopay-sdk/actions/workflows/ci.yml)
 [![English README](https://img.shields.io/badge/Language-English-blue.svg)](https://www.npmjs.com/package/neopay-sdk)
 
 `neopay-sdk`, Node.js ve TypeScript ortamında çalışan, veritabanı (DB) veya dahili cron bağımlılığı bulunmayan, tamamen durumsuz (Stateless), 3. parti ödeme işlemcisi olmadan doğrudan cihaz cüzdanları (HD Wallet `XPUB`, `ZPUB`, `Ltub`, `TPUB`, `VPUB`, `DGUB` ve view key'den Monero subaddress) üzerinden kripto ödeme adresi türeten, canlı kur çevrimi yapan ve on-chain bakiye doğrulaması sağlayan açık kaynaklı bir kütüphanedir.
